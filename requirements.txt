@@ -31,7 +31,7 @@ mkdocs==1.6.1
 mkdocs-material==9.7.7
 mkdocstrings==1.0.6
 mkdocstrings-python==2.0.9
-pymdown-extensions==10.21.3
+pymdown-extensions==11.0.1
 Pygments==2.20.0
 moto<5
 nbconvert
