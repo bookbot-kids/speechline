@@ -4,7 +4,7 @@ transformers
 datasets[audio]
 librosa
 pandas
-tqdm==4.64.1
+tqdm==4.66.3
 p_tqdm==1.4.0
 boto3==1.18.37
 botocore==1.21.37
@@ -27,10 +27,11 @@ flake8
 tox
 pytest
 pytest-cov
-mkdocs==1.4.2
-mkdocs-material==9.0.3
-mkdocstrings==0.19.1
-mkdocstrings-python-legacy==0.2.3
-Pygments==2.15.0
+mkdocs==1.6.1
+mkdocs-material==9.7.7
+mkdocstrings==1.0.6
+mkdocstrings-python==2.0.9
+pymdown-extensions==10.21.3
+Pygments==2.20.0
 moto<5
 nbconvert
